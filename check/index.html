@@ -52,10 +52,13 @@
         font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
         font-size:18px;
         line-height:1.75;
+        line-break:strict;
+        overflow-wrap:break-word;
         -webkit-text-size-adjust:100%;
       }
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height:2rem; }
       img{ max-width:100%; display:block; }
+      .nb{ white-space:nowrap; }
       a{ color:inherit; }
       .wrap{ max-width:760px; margin:0 auto; padding:0 18px; }
 
@@ -88,8 +91,8 @@
         letter-spacing:.14em; font-size:14px; color:#9FC0E4; text-transform:uppercase;
       }
       .hero h1{
-        margin:10px 0 0; font-size:clamp(47px, 12.5vw, 78px);
-        font-weight:900; line-height:1.22; letter-spacing:.01em;
+        margin:10px 0 0; font-size:clamp(36px, 11vw, 78px);
+        font-weight:900; line-height:1.22; letter-spacing:.01em; text-wrap:balance;
       }
       .hero-stat{
         display:flex; align-items:center; gap:20px; flex-wrap:wrap;
@@ -102,7 +105,7 @@
       }
       .hero-stat .hs-num small{ font-size:.36em; margin-left:5px; letter-spacing:0; }
       .hero-stat .hs-lbl{
-        display:block; font-weight:900; font-size:clamp(20px,5.2vw,25px); line-height:1.5;
+        display:block; font-weight:900; font-size:clamp(20px,5.2vw,25px); line-height:1.5; text-wrap:balance;
       }
       .hero-stat .hs-sub{
         display:block; color:#BFD4EC; font-weight:700; font-size:16px; margin-top:5px; line-height:1.6;
@@ -126,7 +129,7 @@
         display:inline-flex; align-items:center; justify-content:center; gap:10px;
         border:0; cursor:pointer; text-decoration:none;
         font-weight:900; font-size:20px; line-height:1.3;
-        border-radius:14px; padding:18px 26px; min-height:60px;
+        border-radius:14px; padding:18px 26px; min-height:60px; text-wrap:balance;
         transition:transform .12s ease, background .12s ease;
       }
       .btn:active{ transform:scale(.98); }
@@ -185,7 +188,7 @@
         display:block; font-family:"Archivo",sans-serif; font-weight:700; font-size:14px;
         letter-spacing:.22em; color:var(--ink-soft); margin:0 0 14px; text-transform:uppercase;
       }
-      h2{ font-size:clamp(27px,7vw,34px); font-weight:900; line-height:1.4; margin:0 0 12px; }
+      h2{ font-size:clamp(27px,7vw,34px); font-weight:900; line-height:1.4; margin:0 0 12px; text-wrap:balance; }
       .lead{ color:var(--ink-soft); font-size:18px; margin:0 0 22px; }
       .card{
         background:var(--surface); border:1.5px solid var(--border);
@@ -207,7 +210,7 @@
       .guide{
         border:2px dashed var(--border); border-radius:14px; padding:16px 18px; margin:0 0 20px;
       }
-      .guide h3{ margin:0 0 8px; font-size:18px; font-weight:900; }
+      .guide h3{ margin:0 0 8px; font-size:18px; font-weight:900; text-wrap:balance; }
       .guide ul{ margin:0; padding-left:22px; color:var(--ink-soft); font-size:17px; }
       .upload-zone{ text-align:center; padding:8px 0 4px; position:relative; }
       .file-input{
@@ -255,7 +258,7 @@
       }
       .angle-num .v{ font-family:"Archivo",sans-serif; font-weight:900; font-size:52px; line-height:1.1; }
       .angle-num .v small{ font-size:22px; }
-      .angle-num .l{ font-size:15px; font-weight:700; color:#BFD4EC; margin-top:2px; }
+      .angle-num .l{ font-size:14px; font-weight:700; color:#BFD4EC; margin-top:2px; text-wrap:balance; }
       .angle-comment{ font-size:19px; font-weight:700; margin:16px 0 0; }
       .fineprint{ font-size:15px; color:var(--ink-soft); margin:14px 0 0; }
 
@@ -298,7 +301,7 @@
         border-radius:14px; padding:20px; border:2px solid var(--border);
         background:var(--chip);
       }
-      .band .band-head{ font-weight:900; font-size:21px; margin:0 0 6px; }
+      .band .band-head{ font-weight:900; font-size:21px; margin:0 0 6px; text-wrap:balance; }
       .band p{ margin:0; font-size:18px; }
       .band.lv2{ border-color:var(--gold); }
       .band.lv3{ border-color:#E8823C; }
@@ -344,11 +347,11 @@
       .report .report-head{ margin:0 -24px 18px; padding:18px 24px 15px; border-bottom:1.5px dashed rgba(255,255,255,.35); display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; }
       .report .report-head .rh-en{ font-family:"Archivo",sans-serif; font-weight:900; font-size:19px; letter-spacing:.2em; color:#B9D6F5; }
       .report .report-head .rh-no{ font-family:"Archivo",sans-serif; font-weight:700; font-size:15px; letter-spacing:.12em; color:#FFB3AB; }
-      .report h3{ margin:0 0 16px; font-size:26px; font-weight:900; }
+      .report h3{ margin:0 0 16px; font-size:26px; font-weight:900; text-wrap:balance; }
       .report td{ font-family:"Archivo","Noto Sans JP",sans-serif; font-variant-numeric:tabular-nums; }
       .report table{ width:100%; border-collapse:collapse; font-size:18px; }
       .report th, .report td{ padding:12px 4px; text-align:left; border-bottom:1px solid rgba(255,255,255,.22); vertical-align:top; }
-      .report th{ font-weight:700; color:#BFD4EC; width:46%; }
+      .report th{ font-weight:700; color:#BFD4EC; width:46%; text-wrap:balance; }
       .report td{ font-weight:900; }
       .report tr:last-child th, .report tr:last-child td{ border-bottom:0; }
       .report .todo{ color:#FFD9D6; font-weight:700; font-size:16px; }
@@ -399,8 +402,8 @@
     <header class="hero">
       <div class="wrap">
         <p class="brand">FLEX姿勢ラボ</p>
-        <h1><span data-i18n="hero_h1a">その首、</span><span class="accent" data-i18n="hero_h1b">ほんまに大丈夫？</span></h1>
-        <p class="sub" data-i18n="hero_sub">ストレートネック（スマホ首）の傾向が、写真1枚で分かる無料の姿勢チェック</p>
+        <h1><span class="nb" data-i18n="hero_h1a">その首、</span><span class="accent nb" data-i18n="hero_h1b">ほんまに大丈夫？</span></h1>
+        <p class="sub" data-i18n="hero_sub">ストレートネック（スマホ⁠首）の傾向が、写真1⁠枚で分かる無料の姿勢チェック</p>
         <div class="meta">
           <span><i class="dot"></i><span data-i18n="hero_meta1">3分でできるセルフチェック</span></span>
           <span><i class="dot"></i><span data-i18n="hero_meta2">国家資格・柔道整復師が確認します</span></span>
@@ -408,7 +411,7 @@
         <div class="hero-stat">
           <span class="hs-num">27<small>kg</small></span>
           <span>
-            <span class="hs-lbl" data-i18n="hero_stat_lbl">首への負担の目安・最大</span>
+            <span class="hs-lbl" data-i18n="hero_stat_lbl">首への負担の目安⁠・⁠最大</span>
             <span class="hs-sub" data-i18n="hero_stat_sub">頭が前に出るほど、首への負担は大きくなります</span>
           </span>
         </div>
@@ -475,7 +478,7 @@
             </div>
             <p class="angle-comment" id="angleComment"></p>
             <p class="fineprint" data-i18n="angle_note">これは目安の測定です。医療的な診断ではありません。詳しいチェックは国家資格・柔道整復師が写真を確認する無料チェック（LINE）でどうぞ。</p>
-            <a class="btn btn-line btn-block" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" style="margin-top:14px" data-i18n="cta_line_btn">LINEで無料チェックを受ける</a>
+            <a class="btn btn-line btn-block" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" style="margin-top:14px" data-i18n="cta_line_btn">LINEで無料チェック⁠を⁠受⁠け⁠る</a>
           </div>
 
           <div class="privacy">
@@ -488,7 +491,7 @@
       <!-- SELF CHECK -->
       <section id="selfcheck">
         <p class="kicker">Self Check</p>
-        <h2 data-i18n="self_h2">ストレートネック・セルフチェック（10項目）</h2>
+        <h2 data-i18n="self_h2">ストレートネック・セルフチェック（10⁠項目）</h2>
         <p class="lead" data-i18n="self_lead">当てはまるものをタップしてください。数はその場で数えます。</p>
 
         <div class="countbar">
@@ -515,7 +518,7 @@
         <h2 data-i18n="three_h2">今日からできる、3つのこと</h2>
         <ol class="three">
           <li><span class="n">1</span><span data-i18n="three_1">スマホの画面を目の高さに近づける</span></li>
-          <li><span class="n">2</span><span data-i18n="three_2">1時間に1回、首をゆっくり回して肩を軽く上下させる</span></li>
+          <li><span class="n">2</span><span data-i18n="three_2">1⁠時間に1⁠回、首をゆっくり回して肩を軽く上下させる</span></li>
           <li><span class="n">3</span><span data-i18n="three_3">寝る前のスマホは布団に入る前に区切る</span></li>
         </ol>
       </section>
@@ -545,7 +548,7 @@
             </div>
           </div>
           <p class="weight-error" id="weightError" role="alert"></p>
-          <button type="button" class="btn btn-red btn-block" id="calcWeight" style="margin-top:16px" data-i18n="weight_btn">BMIと適正体重の目安を見る</button>
+          <button type="button" class="btn btn-red btn-block" id="calcWeight" style="margin-top:16px" data-i18n="weight_btn">BMIと適正体重の目安⁠を⁠見る</button>
 
           <div class="weight-result" id="weightResult">
             <div class="angle-nums">
@@ -564,7 +567,7 @@
             </div>
             <p class="weight-diff" id="weightDiffText"></p>
             <p class="weight-program" data-i18n="weight_program">プログラムでは姿勢と体重、両方を見ます。AIの毎日チェックと週1回の確認で記録していきます。</p>
-            <a class="btn btn-line btn-block" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" style="margin-top:14px" data-i18n="cta_line_btn">LINEで無料チェックを受ける</a>
+            <a class="btn btn-line btn-block" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" style="margin-top:14px" data-i18n="cta_line_btn">LINEで無料チェック⁠を⁠受⁠け⁠る</a>
           </div>
 
           <div class="privacy">
@@ -605,7 +608,7 @@
             </tr>
           </table>
           <p class="fineprint" style="color:#BFD4EC" id="repHint" data-i18n="report_hint">角度チェック・セルフチェック・姿勢×体重チェックをやると、ここにまとめて表示されます。</p>
-          <a class="btn btn-line btn-block" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" data-i18n="cta_line_btn">LINEで無料チェックを受ける</a>
+          <a class="btn btn-line btn-block" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" data-i18n="cta_line_btn">LINEで無料チェック⁠を⁠受⁠け⁠る</a>
         </div>
       </section>
 
@@ -613,14 +616,14 @@
       <section id="cta">
         <div class="cta-card">
           <p class="kicker">Free Check</p>
-          <h2 data-i18n="cta_h2">写真1枚の無料姿勢チェック</h2>
+          <h2 data-i18n="cta_h2">写真1⁠枚の無料姿勢チェック</h2>
           <p class="lead" data-i18n="cta_lead">横向きの写真1枚を公式LINEに送って「チェック」と送るだけ。国家資格・柔道整復師が確認し、当日中にレポートをお返しします。</p>
           <ol class="cta-steps">
             <li><b>1</b><span data-i18n="cta_s1">下のボタンから公式LINEを友だち追加</span></li>
             <li><b>2</b><span data-i18n="cta_s2">横向きの写真1枚を送る</span></li>
             <li><b>3</b><span data-i18n="cta_s3">「チェック」と送るだけ。当日中にレポートが届きます</span></li>
           </ol>
-          <a class="btn btn-line btn-block" id="ctaPrimary" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" data-i18n="cta_line_btn">LINEで無料チェックを受ける</a>
+          <a class="btn btn-line btn-block" id="ctaPrimary" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" data-i18n="cta_line_btn">LINEで無料チェック⁠を⁠受⁠け⁠る</a>
           <a class="btn btn-ghost btn-block" id="ctaSecondary" href="https://www.instagram.com/flex_shisei_lab" target="_blank" rel="noopener" data-i18n="cta_ig_btn">Instagramを見る</a>
         </div>
 
@@ -651,8 +654,8 @@
       var I18N = {
         ja: {
           hero_h1a:"その首、", hero_h1b:"ほんまに大丈夫？",
-          hero_sub:"ストレートネック（スマホ首）の傾向が、写真1枚で分かる無料の姿勢チェック",
-          hero_stat_lbl:"首への負担の目安・最大",
+          hero_sub:"ストレートネック（スマホ⁠首）の傾向が、写真1⁠枚で分かる無料の姿勢チェック",
+          hero_stat_lbl:"首への負担の目安⁠・⁠最大",
           hero_stat_sub:"頭が前に出るほど、首への負担は大きくなります",
           hero_meta1:"3分でできるセルフチェック",
           hero_meta2:"国家資格・柔道整復師が確認します",
@@ -675,14 +678,14 @@
           about:"約",
           angle_note:"これは目安の測定です。医療的な診断ではありません。詳しいチェックは国家資格・柔道整復師が写真を確認する無料チェック（LINE）でどうぞ。",
           privacy:"写真はあなたの端末の中だけで処理されます。外部に送信されることはありません。",
-          self_h2:"ストレートネック・セルフチェック（10項目）",
+          self_h2:"ストレートネック・セルフチェック（10⁠項目）",
           self_lead:"当てはまるものをタップしてください。数はその場で数えます。",
           self_count_lbl:"当てはまる項目",
           self_btn:"結果を見る",
           self_note:"このチェックは傾向を見るためのもので、医療的な診断ではありません。",
           three_h2:"今日からできる、3つのこと",
           three_1:"スマホの画面を目の高さに近づける",
-          three_2:"1時間に1回、首をゆっくり回して肩を軽く上下させる",
+          three_2:"1⁠時間に1⁠回、首をゆっくり回して肩を軽く上下させる",
           three_3:"寝る前のスマホは布団に入る前に区切る",
           report_h2:"姿勢チェックの測定レポート",
           report_h3:"チェック結果のまとめ",
@@ -697,33 +700,33 @@
           weight_lead:"「楽して痩せたい」は、みんなの本音です。無理な運動や極端な食事制限ではなく、毎日の姿勢と習慣の見直しから始めるためのチェックです。姿勢が変わると、立ち姿・歩き姿の印象も変わります。",
           weight_height_lbl:"身長",
           weight_weight_lbl:"体重",
-          weight_btn:"BMIと適正体重の目安を見る",
+          weight_btn:"BMIと適正体重の目安⁠を⁠見る",
           weight_lbl_bmi:"BMI",
           weight_lbl_ideal:"適正体重の目安（BMI 22）",
           weight_note:"BMIは身長と体重から計算する目安の指標です。医療的な診断ではありません。",
           weight_privacy:"入力した身長と体重は、あなたの端末の中だけで計算されます。保存・送信されることはありません。",
           weight_program:"プログラムでは姿勢と体重、両方を見ます。AIの毎日チェックと週1回の確認で記録していきます。",
-          weight_invalid:"身長と体重を入力してください。身長は100〜220cm、体重は30〜200kgの範囲が目安です。",
+          weight_invalid:"身長と体重を入力してください。身長は100〜220⁠cm、体重は30〜200⁠kgの範囲が目安です。",
           weight_bands:[
             {cls:"lv2", head:"BMI 18.5未満：低体重の傾向です", text:"低体重の傾向です。減らす方向ではなく、毎日の姿勢と習慣を整えるところから始めましょう。"},
             {cls:"lv1", head:"BMI 18.5〜25未満：普通体重の範囲です", text:"普通体重の範囲内です。体重を大きく変えるより、姿勢と習慣を整えて、立ち姿・歩き姿の印象から見直していきましょう。"},
             {cls:"lv3", head:"BMI 25〜30未満：肥満（1度）の範囲です", text:"普通体重より上にある傾向です。無理な運動や極端な食事制限ではなく、毎日の姿勢と習慣の見直しから始めるのが、続けやすい進め方です。"},
             {cls:"lv4", head:"BMI 30以上：肥満（2度以上）の範囲です", text:"体重による負担が大きくなりやすい傾向です。焦らず、姿勢と習慣の見直しから一歩ずつ進めましょう。気になる症状がある場合は、医療機関にも相談してください。"}
           ],
-          weight_diff_over:function(diff, ideal){ return "適正体重（約"+ideal+"kg）まで、目安として約"+diff+"kgの差があります。無理なペースではなく、姿勢と習慣の見直しから始めてみてください。"; },
-          weight_diff_under:function(diff, ideal){ return "適正体重（約"+ideal+"kg）まで、目安として約"+diff+"kg下回っています。減らす方向ではなく、姿勢と毎日の習慣を整えるところから始めましょう。"; },
-          weight_diff_normal:function(ideal){ return "普通体重の範囲内です。適正体重の目安は約"+ideal+"kgですが、無理に減らす必要はありません。姿勢と習慣を整えることを優先しましょう。"; },
+          weight_diff_over:function(diff, ideal){ return "適正体重（約⁠"+ideal+"⁠kg）まで、目安として約⁠"+diff+"⁠kgの差があります。無理なペースではなく、姿勢と習慣の見直しから始めてみてください。"; },
+          weight_diff_under:function(diff, ideal){ return "適正体重（約⁠"+ideal+"⁠kg）まで、目安として約⁠"+diff+"⁠kg下回っています。減らす方向ではなく、姿勢と毎日の習慣を整えるところから始めましょう。"; },
+          weight_diff_normal:function(ideal){ return "普通体重の範囲内です。適正体重の目安は約⁠"+ideal+"⁠kgですが、無理に減らす必要はありません。姿勢と習慣を整えることを優先しましょう。"; },
           rep_bmi:function(b){ return b.toFixed(1); },
-          rep_ideal_over:function(diff, ideal){ return "適正体重（約"+ideal+"kg）まで約"+diff+"kg"; },
-          rep_ideal_under:function(diff, ideal){ return "適正体重（約"+ideal+"kg）まで約"+diff+"kg下回っています"; },
-          rep_ideal_normal:function(ideal){ return "普通体重の範囲内です（適正体重の目安 約"+ideal+"kg）"; },
+          rep_ideal_over:function(diff, ideal){ return "適正体重（約⁠"+ideal+"⁠kg）まで約⁠"+diff+"⁠kg"; },
+          rep_ideal_under:function(diff, ideal){ return "適正体重（約⁠"+ideal+"⁠kg）まで約⁠"+diff+"⁠kg下回っています"; },
+          rep_ideal_normal:function(ideal){ return "普通体重の範囲内です（適正体重の目安 約⁠"+ideal+"⁠kg）"; },
           rep_todo_weight:"姿勢×体重チェックはまだです",
-          cta_h2:"写真1枚の無料姿勢チェック",
+          cta_h2:"写真1⁠枚の無料姿勢チェック",
           cta_lead:"横向きの写真1枚を公式LINEに送って「チェック」と送るだけ。国家資格・柔道整復師が確認し、当日中にレポートをお返しします。",
           cta_s1:"下のボタンから公式LINEを友だち追加",
           cta_s2:"横向きの写真1枚を送る",
           cta_s3:"「チェック」と送るだけ。当日中にレポートが届きます",
-          cta_line_btn:"LINEで無料チェックを受ける",
+          cta_line_btn:"LINEで無料チェック⁠を⁠受⁠け⁠る",
           cta_ig_btn:"Instagramを見る",
           cta_ig_primary:"Instagram DMで無料チェックを受ける",
           foot_1:"国家資格・柔道整復師による、オンライン姿勢ケア。店舗での施術はありません。",
@@ -743,7 +746,7 @@
           ],
           bands:[
             {cls:"lv1", head:"0〜2個：今のところ大きな傾向は見られません", text:"今のところ大きな傾向は見られません。姿勢のくせは少しずつ積み重なるので、たまにこのチェックをしてみてください。"},
-            {cls:"lv2", head:"3〜5個：スマホ首の傾向が出てきています", text:"スマホ首の傾向が出てきています。まずはスマホを見る高さと、1時間に1回のリセットから始めてみてください。"},
+            {cls:"lv2", head:"3〜5個：スマホ首の傾向が出てきています", text:"スマホ首の傾向が出てきています。まずはスマホを見る高さと、1⁠時間に1⁠回のリセットから始めてみてください。"},
             {cls:"lv3", head:"6〜8個：首への負担が積み重なっています", text:"首への負担がかなり積み重なっている状態です。姿勢のくせを1つずつ見直すタイミングです。"},
             {cls:"lv4", head:"9〜10個：首ががんばりすぎている状態です", text:"首が毎日の姿勢のくせにがんばりすぎている状態です。スマホの高さと座る姿勢から見直してみてください。"}
           ],
@@ -754,12 +757,12 @@
           angle_comments:[
             "頭の位置はほぼ真上。良い状態をキープ。",
             "少し前に出ています。スマホの高さ意識から。",
-            "前に出た状態が続いている傾向。負担は頭の重さの3倍以上に。",
+            "前に出た状態が続いている傾向。負担は頭の重さの3⁠倍以上に。",
             "かなり前に出ています。写真チェックで詳しく見る価値あり。"
           ],
-          rep_count:function(n){ return n+" / 10 個"; },
-          rep_deg:function(d){ return d+"°"; },
-          rep_kg:function(k){ return "約 "+k+" kg"; },
+          rep_count:function(n){ return n+" / 10 個"; },
+          rep_deg:function(d){ return d+"⁠°"; },
+          rep_kg:function(k){ return "約 "+k+" kg"; },
           rep_todo_angle:"角度チェックはまだです",
           rep_todo_self:"「結果を見る」を押すと反映されます",
           en_note_html:'JP: 無料姿勢チェックは公式LINEでも受けられます。写真1枚を送って「チェック」と送るだけ： <a href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener">LINE公式アカウント</a>'
@@ -818,20 +821,20 @@
           weight_note:"BMI is a guide calculated from your height and weight. It is not a medical diagnosis.",
           weight_privacy:"Your height and weight are calculated only on your device. They are never saved or sent anywhere.",
           weight_program:"The program looks at both posture and weight, recorded with a daily AI check and a weekly review.",
-          weight_invalid:"Please enter your height and weight. As a guide, height 100–220 cm and weight 30–200 kg.",
+          weight_invalid:"Please enter your height and weight. As a guide, height 100–220 cm and weight 30–200 kg.",
           weight_bands:[
             {cls:"lv2", head:"BMI under 18.5: Tending toward underweight", text:"You are tending toward the underweight range. Rather than trying to lose more, start by settling your everyday posture and habits."},
             {cls:"lv1", head:"BMI 18.5 to under 25: In the normal weight range", text:"You are in the normal weight range. Rather than changing your weight a lot, settle your posture and habits and review how you look standing and walking."},
             {cls:"lv3", head:"BMI 25 to under 30: In the obesity (class 1) range", text:"You are tending above the normal range. An easier way to keep going is to start by reviewing your everyday posture and habits, not extreme exercise or strict dieting."},
             {cls:"lv4", head:"BMI 30 or above: In the obesity (class 2 or above) range", text:"The load from body weight tends to be greater. Take it one step at a time, starting with your posture and habits, without rushing. If you have symptoms that worry you, please also consult a medical professional."}
           ],
-          weight_diff_over:function(diff, ideal){ return "As a guide, there is about "+diff+" kg to the healthy weight of approx. "+ideal+" kg. Start by reviewing your posture and habits, at a pace that is not forced."; },
-          weight_diff_under:function(diff, ideal){ return "As a guide, you are about "+diff+" kg below the healthy weight of approx. "+ideal+" kg. Rather than losing, start by settling your posture and everyday habits."; },
-          weight_diff_normal:function(ideal){ return "You are in the normal weight range. The healthy-weight guide is approx. "+ideal+" kg, but there is no need to force yourself to lose weight. Prioritise settling your posture and habits."; },
+          weight_diff_over:function(diff, ideal){ return "As a guide, there is about "+diff+" kg to the healthy weight of approx. "+ideal+" kg. Start by reviewing your posture and habits, at a pace that is not forced."; },
+          weight_diff_under:function(diff, ideal){ return "As a guide, you are about "+diff+" kg below the healthy weight of approx. "+ideal+" kg. Rather than losing, start by settling your posture and everyday habits."; },
+          weight_diff_normal:function(ideal){ return "You are in the normal weight range. The healthy-weight guide is approx. "+ideal+" kg, but there is no need to force yourself to lose weight. Prioritise settling your posture and habits."; },
           rep_bmi:function(b){ return b.toFixed(1); },
-          rep_ideal_over:function(diff, ideal){ return "Approx. "+diff+" kg to a healthy weight of approx. "+ideal+" kg"; },
-          rep_ideal_under:function(diff, ideal){ return "Approx. "+diff+" kg below a healthy weight of approx. "+ideal+" kg"; },
-          rep_ideal_normal:function(ideal){ return "In the normal range (healthy-weight guide approx. "+ideal+" kg)"; },
+          rep_ideal_over:function(diff, ideal){ return "Approx. "+diff+" kg to a healthy weight of approx. "+ideal+" kg"; },
+          rep_ideal_under:function(diff, ideal){ return "Approx. "+diff+" kg below a healthy weight of approx. "+ideal+" kg"; },
+          rep_ideal_normal:function(ideal){ return "In the normal range (healthy-weight guide approx. "+ideal+" kg)"; },
           rep_todo_weight:"Posture × weight check not done yet",
           cta_h2:"Free posture check with one photo",
           cta_lead:"Send a side-view photo via Instagram DM. A nationally licensed Judo Therapist (Japan) reviews it and replies with a report the same day. LINE is also available if you use it.",
@@ -872,9 +875,9 @@
             "A forward-head tendency that tends to continue. The load is over 3 times the weight of your head.",
             "Your head is well forward. Worth a closer look with the photo check."
           ],
-          rep_count:function(n){ return n+" / 10 items"; },
-          rep_deg:function(d){ return d+"°"; },
-          rep_kg:function(k){ return "approx. "+k+" kg"; },
+          rep_count:function(n){ return n+" / 10 items"; },
+          rep_deg:function(d){ return d+"⁠°"; },
+          rep_kg:function(k){ return "approx. "+k+" kg"; },
           rep_todo_angle:"Angle check not done yet",
           rep_todo_self:"Tap “See my result” to add it here",
           en_note_html:'EN: Free posture check — send a side-view photo via Instagram DM: <a href="https://www.instagram.com/flex_shisei_lab" target="_blank" rel="noopener">@flex_shisei_lab</a>'
