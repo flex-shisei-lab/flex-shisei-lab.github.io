@@ -44,10 +44,13 @@
         color: var(--text);
         font-size: 18px;
         line-height: 1.85;
+        line-break: strict;
+        overflow-wrap: break-word;
         -webkit-font-smoothing: antialiased;
       }
       a { color: inherit; }
       img { max-width: 100%; display: block; }
+      .nb { white-space: nowrap; }
 
       /* ---------- ファーストビュー ---------- */
       .hero {
@@ -74,6 +77,7 @@
         font-weight: 900;
         line-height: 1.3;
         letter-spacing: 0.01em;
+        text-wrap: balance;
       }
       .hero-btn {
         margin-top: clamp(40px, 7vh, 68px);
@@ -99,6 +103,7 @@
       }
       .hero-btn:hover, .hero-btn:focus-visible { background: var(--line-green-dark); transform: scale(1.02); box-shadow: 0 24px 48px rgba(6, 199, 85, 0.55), 0 6px 16px rgba(13, 32, 56, 0.20); }
       .hero-btn:active { transform: scale(0.98); }
+      .hero-btn { text-wrap: balance; }
       .hero-btn svg { flex: none; width: 36px; height: 36px; }
       .hero-price {
         margin: 24px 0 0;
@@ -107,6 +112,7 @@
         color: var(--text);
         letter-spacing: 0.02em;
         line-height: 1.6;
+        text-wrap: balance;
       }
       .hero-price .price-num { font-size: 22px; font-weight: 900; color: var(--red); }
       .hero-price .free-word { font-size: 20px; font-weight: 900; }
@@ -120,6 +126,7 @@
         font-size: clamp(30px, 6.8vw, 42px);
         font-weight: 900;
         line-height: 1.4;
+        text-wrap: balance;
       }
       h2 .accent { color: var(--red); }
       .lead { margin: 0 0 32px; font-size: 19px; color: var(--text-sub); }
@@ -156,7 +163,7 @@
         margin-bottom: 16px;
       }
       @media (prefers-color-scheme: dark) { .step-num { background: var(--red); } }
-      .step h3 { margin: 0 0 8px; font-size: 21px; font-weight: 700; line-height: 1.5; }
+      .step h3 { margin: 0 0 8px; font-size: 21px; font-weight: 700; line-height: 1.5; text-wrap: balance; }
       .step p { margin: 0; font-size: 17px; color: var(--text-sub); }
       .step-note {
         margin-top: 28px;
@@ -174,7 +181,7 @@
         background: var(--bg);
       }
       @media (prefers-color-scheme: dark) { .program-card { border-color: var(--text-sub); } }
-      .program-name { margin: 0 0 4px; font-size: clamp(26px, 6vw, 36px); font-weight: 900; line-height: 1.4; }
+      .program-name { margin: 0 0 4px; font-size: clamp(26px, 6vw, 36px); font-weight: 900; line-height: 1.4; text-wrap: balance; }
       .program-price { margin: 0 0 24px; font-size: 22px; font-weight: 700; }
       .program-price strong { font-size: clamp(44px, 10vw, 56px); font-weight: 900; color: var(--red); line-height: 1.1; }
       .program-list { margin: 0 0 28px; padding: 0; list-style: none; display: grid; gap: 14px; }
@@ -220,9 +227,11 @@
         text-decoration: none;
         width: 100%;
         box-shadow: 0 10px 24px rgba(13, 32, 56, 0.16);
+        text-wrap: balance;
       }
       .btn-line { box-shadow: 0 14px 30px rgba(6, 199, 85, 0.38); }
       @media (min-width: 560px) { .btn { width: auto; } }
+      @media (max-width: 559px) { .btn { padding: 18px 28px; } }
       .btn-navy { background: var(--navy); color: #ffffff; }
       .btn-navy:hover, .btn-navy:focus-visible { background: var(--navy-soft); }
       @media (prefers-color-scheme: dark) { .btn-navy { background: var(--red); } .btn-navy:hover, .btn-navy:focus-visible { background: #c92a21; } }
@@ -372,7 +381,7 @@
         background: var(--red);
         margin-top: 12px;
       }
-      .fusion-item h3 { margin: 10px 0 8px; font-size: 21px; font-weight: 700; line-height: 1.5; }
+      .fusion-item h3 { margin: 10px 0 8px; font-size: 21px; font-weight: 700; line-height: 1.5; text-wrap: balance; }
       .fusion-item p { margin: 0; font-size: 17px; line-height: 1.8; color: #d7e2ee; }
       .fusion-x {
         font-family: "Barlow Condensed", sans-serif;
@@ -463,12 +472,12 @@
     <!-- ファーストビュー：ロゴ＋キャッチ＋ボタン1つだけ -->
     <header class="hero">
       <h1 class="hero-logo">FLEX<span class="accent">姿勢</span>ラボ</h1>
-      <p class="hero-catch">その首、ほんまに大丈夫？</p>
+      <p class="hero-catch"><span class="nb">その首、</span><span class="nb">ほんまに大丈夫？</span></p>
       <a class="hero-btn" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener">
         <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.64 2 11.13c0 4.03 3.55 7.4 8.35 7.97.33.07.77.22.88.5.1.26.07.66.03.92l-.14.84c-.04.26-.2 1.02.9.56 1.1-.47 5.93-3.5 8.09-5.98C21.53 15.2 22 13.27 22 11.13 22 6.64 17.52 3 12 3zM7.6 13.9H5.28a.62.62 0 0 1-.62-.62V8.93a.62.62 0 1 1 1.24 0v3.73H7.6a.62.62 0 1 1 0 1.24zm1.98-.62a.62.62 0 0 1-1.24 0V8.93a.62.62 0 1 1 1.24 0v4.35zm5.15 0a.62.62 0 0 1-.97.51l-2.4-2.9v2.39a.62.62 0 1 1-1.24 0V8.93a.62.62 0 0 1 .97-.51l2.4 2.9V8.93a.62.62 0 1 1 1.24 0v4.35zm3.99-3.12a.62.62 0 1 1 0 1.24h-1.7v.85h1.7a.62.62 0 1 1 0 1.24h-2.32a.62.62 0 0 1-.62-.62V8.93c0-.34.28-.62.62-.62h2.32a.62.62 0 1 1 0 1.24h-1.7v.61h1.7z"/></svg>
-        写真1枚で無料チェックを受ける
+        <span class="hb-txt"><span class="nb">写真1枚</span>で無料チェックを受ける</span>
       </a>
-      <p class="hero-price">チェックは<span class="free-word">無料</span>／プログラムは月額<span class="price-num">3,300円</span>（税込）・いつでも解約OK</p>
+      <p class="hero-price">チェックは<span class="free-word">無料</span>／プログラムは月額<span class="price-num nb">3,300円</span><span class="nb">（税込）</span>・いつでも解約OK</p>
     </header>
 
     <main>
@@ -489,7 +498,7 @@
             <div class="fusion-grid">
               <div class="fusion-item">
                 <p class="fusion-word" aria-hidden="true">NECK</p>
-                <h3>ストレートネック（スマホ首）</h3>
+                <h3>ストレートネック<span class="nb">（スマホ首）</span></h3>
                 <p>首の傾きと負担の傾向を、横向きの写真1枚で確認します。</p>
               </div>
               <div class="fusion-x" aria-hidden="true">×</div>
@@ -532,10 +541,10 @@
               <p>当日中に、姿勢の傾向とセルフケアの方向性をまとめたレポートをお届けします。</p>
             </li>
           </ol>
-          <p class="step-note">レポートは<span class="accent">国家資格・柔道整復師</span>が確認します</p>
+          <p class="step-note">レポートは<span class="accent nb">国家資格・柔道整復師</span>が確認します</p>
           <div class="app-cta">
             <p class="app-cta-label">ブラウザですぐ試せるWebチェックもあります</p>
-            <a class="btn btn-app" href="/check/" target="_blank" rel="noopener">今すぐWebでチェックする（無料・登録不要）</a>
+            <a class="btn btn-app" href="/check/" target="_blank" rel="noopener">今すぐWebでチェックする<span class="nb">（無料・登録不要）</span></a>
           </div>
           <p style="text-align:center; margin-top:28px;">
             <a class="btn btn-line" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener">LINEで無料チェックを受ける</a>
@@ -551,8 +560,8 @@
           <p class="lead">チェックの先の「続ける仕組み」を、noteメンバーシップでご用意しています。</p>
           <div class="program-card">
             <p class="program-en" aria-hidden="true">POSTURE <span class="x">×</span> WEIGHT</p>
-            <p class="program-name">FLEX スマホ首ケアプログラム</p>
-            <p class="program-price">月額 <strong>3,300円</strong>（税込）</p>
+            <p class="program-name"><span class="nb">FLEX スマホ首</span><span class="nb">ケアプログラム</span></p>
+            <p class="program-price">月額 <strong class="nb">3,300円</strong><span class="nb">（税込）</span></p>
             <ul class="program-list">
               <li>会員限定記事（週1回程度）で、姿勢ケアの知識と実践を少しずつ</li>
               <li>2週間実践プランで、無理なく続けられる流れをつくります</li>
@@ -562,7 +571,7 @@
             </ul>
             <p class="program-diet">「楽して痩せたい」は、みんなの本音やと思います。ここでは無理な運動や極端な食事制限ではなく、<strong>毎日の姿勢と習慣の見直し</strong>から。姿勢と体重の両方を記録しながら、続けられる形を一緒につくっていきます。</p>
             <div class="program-meta">
-              <span>定員10名まで</span>
+              <span class="nb">定員10名まで</span>
               <span>いつでも解約できます</span>
             </div>
             <a class="btn btn-navy" href="https://note.com/flex_shisei_lab/membership" target="_blank" rel="noopener">プログラムに申し込む（note）</a>
