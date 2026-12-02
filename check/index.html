@@ -94,6 +94,7 @@
         margin:10px 0 0; font-size:clamp(36px, 11vw, 78px);
         font-weight:900; line-height:1.22; letter-spacing:.01em; text-wrap:balance;
       }
+      body[data-lang="en"] .hero h1{ font-size:clamp(32px,10vw,78px); }
       .hero-stat{
         display:flex; align-items:center; gap:20px; flex-wrap:wrap;
         margin:2px 0 26px;
@@ -114,6 +115,7 @@
       .hero .sub{
         margin:16px 0 0; font-size:clamp(19px,5vw,23px); font-weight:700; line-height:1.6;
       }
+      @media (max-width:480px){ .hero .sub{ font-size:17px; } }
       .hero .meta{
         display:flex; flex-wrap:wrap; gap:10px; margin:20px 0 26px;
       }
@@ -138,8 +140,10 @@
       .btn-line{
         background:var(--line-green-dark); color:#fff;
         font-size:22px; padding:20px 28px; min-height:68px;
+        flex-wrap:wrap;
         box-shadow:0 14px 34px rgba(5,168,71,.5), 0 3px 0 #046B31;
       }
+      @media (max-width:480px){ .btn-line{ padding:20px 18px; } }
       .btn-line:hover{ background:#048C3C; }
       .btn-ghost{
         background:var(--surface); color:var(--ink); border:2px solid var(--border);
@@ -402,8 +406,8 @@
     <header class="hero">
       <div class="wrap">
         <p class="brand">FLEX<span class="nb">姿勢</span>ラボ</p>
-        <h1><span class="nb" data-i18n="hero_h1a">その首、</span><span class="accent nb" data-i18n="hero_h1b">ほんまに大丈夫？</span></h1>
-        <p class="sub" data-i18n="hero_sub"><span class="nb">ストレートネック（スマホ首）</span><span class="nb">の傾向が、写真1枚で分かる</span><span class="nb">無料の姿勢チェック</span></p>
+        <h1><span class="nb" data-i18n="hero_h1a">その首、</span><br><span class="accent nb" data-i18n="hero_h1b">ほんまに大丈夫？</span></h1>
+        <p class="sub" data-i18n="hero_sub"><span class="nb">ストレートネック（スマホ首）の傾向が、</span><span class="nb">写真1枚で分かる無料の姿勢チェック</span></p>
         <div class="meta">
           <span><i class="dot"></i><span data-i18n="hero_meta1">3分でできる<span class="nb">セルフチェック</span></span></span>
           <span><i class="dot"></i><span data-i18n="hero_meta2"><span class="nb">国家資格・柔道整復師</span>が<span class="nb">確認します</span></span></span>
@@ -432,11 +436,11 @@
       <!-- PHOTO ANGLE CHECK -->
       <section id="angle">
         <p class="kicker">Photo Check</p>
-        <h2 data-i18n="angle_h2">写真で測る、<span class="nb">スマホ首</span>の<span class="nb">角度チェック</span></h2>
-        <p class="lead" data-i18n="angle_lead">横向きの写真に「耳・肩・腰」の3点を<span class="nb">置くだけ</span>。首が前に傾いている角度と、首への負担の目安がその場で<span class="nb">分かります</span>。</p>
+        <h2 data-i18n="angle_h2"><span class="nb">写真で測る、</span><span class="nb">スマホ首の角度チェック</span></h2>
+        <p class="lead" data-i18n="angle_lead">横向きの写真に「耳・肩・腰」の3点を<span class="nb">置くだけ</span>。首が前に<span class="nb">傾いている</span>角度と、首への負担の目安が<span class="nb">その場で</span><span class="nb">分かります</span>。</p>
 
         <ol class="steps">
-          <li><b>1</b><span data-i18n="angle_s1">横向きの写真を<span class="nb">アップロード</span>（その場で撮影も<span class="nb">できます</span>）</span></li>
+          <li><b>1</b><span data-i18n="angle_s1">横向きの写真を<span class="nb">アップロード</span>（<span class="nb">その場で</span>撮影も<span class="nb">できます</span>）</span></li>
           <li><b>2</b><span data-i18n="angle_s2">写真の上で「耳 → 肩 → 腰」の順に<span class="nb">タップして</span>点を置く（<span class="nb">ドラッグ</span>で<span class="nb">微調整できます</span>）</span></li>
           <li><b>3</b><span data-i18n="angle_s3">角度と首への負担の目安を自動で<span class="nb">計算します</span></span></li>
         </ol>
@@ -446,7 +450,7 @@
           <ul>
             <li data-i18n="guide_1">横向きで撮る</li>
             <li data-i18n="guide_2">耳と肩が見える服装で</li>
-            <li data-i18n="guide_3"><span class="nb">スマホ</span>は胸の高さで、人に撮ってもらうか三脚を<span class="nb">使う</span></li>
+            <li data-i18n="guide_3"><span class="nb">スマホ</span>は胸の<span class="nb">高さで</span>、人に撮ってもらうか三脚を<span class="nb">使う</span></li>
           </ul>
         </div>
 
@@ -477,13 +481,13 @@
               </div>
             </div>
             <p class="angle-comment" id="angleComment"></p>
-            <p class="fineprint" data-i18n="angle_note">これは目安の測定です。医療的な診断では<span class="nb">ありません</span>。詳しい<span class="nb">チェック</span>は<span class="nb">国家資格・柔道整復師</span>が写真を確認する<span class="nb">無料チェック</span>（LINE）でどうぞ。</p>
-            <a class="btn btn-line btn-block" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" style="margin-top:14px" data-i18n="cta_line_btn">LINEで<span class="nb">無料チェック⁠を⁠受⁠け⁠る</span></a>
+            <p class="fineprint" data-i18n="angle_note">これは目安の測定です。<span class="nb">医療的な</span>診断では<span class="nb">ありません</span>。詳しい<span class="nb">チェック</span>は<span class="nb">国家資格・柔道整復師</span>が写真を確認する<span class="nb">無料チェック</span>（LINE）でどうぞ。</p>
+            <a class="btn btn-line btn-block" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" style="margin-top:14px" data-i18n="cta_line_btn"><span class="nb">LINEで</span><span class="nb">無料チェック⁠を⁠受⁠け⁠る</span></a>
           </div>
 
           <div class="privacy">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" fill="currentColor" opacity=".25"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span data-i18n="privacy">写真はあなたの端末の中だけで<span class="nb">処理されます</span>。外部に送信されることは<span class="nb">ありません</span>。</span>
+            <span data-i18n="privacy">写真はあなたの端末<span class="nb">の中だけで</span><span class="nb">処理されます</span>。外部に送信される<span class="nb">ことはありません</span>。</span>
           </div>
         </div>
       </section>
@@ -492,7 +496,7 @@
       <section id="selfcheck">
         <p class="kicker">Self Check</p>
         <h2 data-i18n="self_h2"><span class="nb">ストレートネック</span>・<span class="nb">セルフチェック</span>（10⁠項目）</h2>
-        <p class="lead" data-i18n="self_lead">当てはまるものを<span class="nb">タップしてください</span>。数はその場で<span class="nb">数えます</span>。</p>
+        <p class="lead" data-i18n="self_lead">当てはまるものを<span class="nb">タップしてください</span>。数は<span class="nb">その場で</span><span class="nb">数えます</span>。</p>
 
         <div class="countbar">
           <span class="lbl" data-i18n="self_count_lbl">当てはまる項目</span>
@@ -508,7 +512,7 @@
             <p class="band-head" id="bandHead"></p>
             <p id="bandText"></p>
           </div>
-          <p class="fineprint" data-i18n="self_note">この<span class="nb">チェック</span>は傾向を見るためのもので、医療的な診断では<span class="nb">ありません</span>。</p>
+          <p class="fineprint" data-i18n="self_note">この<span class="nb">チェック</span>は傾向を見るためのもので、<span class="nb">医療的な</span>診断では<span class="nb">ありません</span>。</p>
         </div>
       </section>
 
@@ -518,7 +522,7 @@
         <h2 data-i18n="three_h2">今日からできる、3つのこと</h2>
         <ol class="three">
           <li><span class="n">1</span><span data-i18n="three_1"><span class="nb">スマホ</span>の画面を目の高さに<span class="nb">近づける</span></span></li>
-          <li><span class="n">2</span><span data-i18n="three_2">1⁠時間に1⁠回、首をゆっくり回して肩を軽く<span class="nb">上下させる</span></span></li>
+          <li><span class="n">2</span><span data-i18n="three_2">1⁠時間に1⁠回、首をゆっくり<span class="nb">回して</span>肩を軽く<span class="nb">上下させる</span></span></li>
           <li><span class="n">3</span><span data-i18n="three_3">寝る前の<span class="nb">スマホ</span>は布団に入る前に<span class="nb">区切る</span></span></li>
         </ol>
       </section>
@@ -528,7 +532,7 @@
         <p class="kicker-xl" aria-hidden="true">POSTURE <span class="x">×</span> WEIGHT</p>
         <span class="kicker-xl-sub">Straight Neck × Weight Care — Flex Lab Check 02</span>
         <h2 data-i18n="weight_h2">首と体重、同時に見る。</h2>
-        <p class="lead" data-i18n="weight_lead">「楽して痩せたい」は、みんなの本音です。無理な運動や極端な食事制限ではなく、毎日の姿勢と習慣の見直しから始めるための<span class="nb">チェック</span>です。姿勢が変わると、立ち姿・歩き姿の印象も変わります。</p>
+        <p class="lead" data-i18n="weight_lead">「楽して痩せたい」は、みんなの本音です。<span class="nb">無理な</span>運動や極端な食事制限ではなく、毎日の<span class="nb">姿勢と習慣</span>の見直しから始めるための<span class="nb">チェックです</span>。姿勢が変わると、立ち姿・歩き姿の印象も変わります。</p>
 
         <div class="card">
           <div class="weight-grid">
@@ -567,14 +571,14 @@
             </div>
             <p class="weight-diff" id="weightDiffText"></p>
             <p class="weight-program" data-i18n="weight_program">プログラムでは姿勢と体重、両方を見ます。AIの毎日<span class="nb">チェック</span>と週1回の確認で<span class="nb">記録していきます</span>。</p>
-            <a class="btn btn-line btn-block" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" style="margin-top:14px" data-i18n="cta_line_btn">LINEで<span class="nb">無料チェック⁠を⁠受⁠け⁠る</span></a>
+            <a class="btn btn-line btn-block" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" style="margin-top:14px" data-i18n="cta_line_btn"><span class="nb">LINEで</span><span class="nb">無料チェック⁠を⁠受⁠け⁠る</span></a>
           </div>
 
           <div class="privacy">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" fill="currentColor" opacity=".25"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span data-i18n="weight_privacy">入力した身長と体重は、あなたの端末の中だけで<span class="nb">計算されます</span>。保存・送信されることは<span class="nb">ありません</span>。</span>
+            <span data-i18n="weight_privacy">入力した身長と体重は、あなたの端末<span class="nb">の中だけで</span><span class="nb">計算されます</span>。保存・送信される<span class="nb">ことはありません</span>。</span>
           </div>
-          <p class="fineprint" data-i18n="weight_note">BMIは身長と体重から計算する目安の指標です。医療的な診断では<span class="nb">ありません</span>。</p>
+          <p class="fineprint" data-i18n="weight_note">BMIは身長と体重から計算する目安の指標です。<span class="nb">医療的な</span>診断では<span class="nb">ありません</span>。</p>
         </div>
       </section>
 
@@ -603,12 +607,12 @@
               <td id="repBmi">—</td>
             </tr>
             <tr>
-              <th data-i18n="report_r5">適正体重までの目安</th>
+              <th data-i18n="report_r5">適正体重<span class="nb">までの目安</span></th>
               <td id="repIdeal">—</td>
             </tr>
           </table>
-          <p class="fineprint" style="color:#BFD4EC" id="repHint" data-i18n="report_hint"><span class="nb">角度チェック</span>・<span class="nb">セルフチェック</span>・<span class="nb">姿勢×体重チェック</span>をやると、ここにまとめて表示されます。</p>
-          <a class="btn btn-line btn-block" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" data-i18n="cta_line_btn">LINEで<span class="nb">無料チェック⁠を⁠受⁠け⁠る</span></a>
+          <p class="fineprint" style="color:#BFD4EC" id="repHint" data-i18n="report_hint"><span class="nb">角度チェック</span>・<span class="nb">セルフチェック</span>・<span class="nb">姿勢×体重チェック</span>をやると、ここにまとめて<span class="nb">表示されます</span>。</p>
+          <a class="btn btn-line btn-block" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" data-i18n="cta_line_btn"><span class="nb">LINEで</span><span class="nb">無料チェック⁠を⁠受⁠け⁠る</span></a>
         </div>
       </section>
 
@@ -617,13 +621,13 @@
         <div class="cta-card">
           <p class="kicker">Free Check</p>
           <h2 data-i18n="cta_h2"><span class="nb">写真1⁠枚</span>の<span class="nb">無料姿勢チェック</span></h2>
-          <p class="lead" data-i18n="cta_lead">横向きの<span class="nb">写真1枚</span>を公式LINEに送って「<span class="nb">チェック</span>」と<span class="nb">送るだけ</span>。<span class="nb">国家資格・柔道整復師</span>が確認し、当日中に<span class="nb">レポート</span>を<span class="nb">お返しします</span>。</p>
+          <p class="lead" data-i18n="cta_lead">横向きの<span class="nb">写真1枚</span>を公式LINEに送って「<span class="nb">チェック</span>」と<span class="nb">送るだけ</span>。<span class="nb">国家資格・柔道整復師</span>が確認し、<span class="nb">当日中に</span><span class="nb">レポート</span>を<span class="nb">お返しします</span>。</p>
           <ol class="cta-steps">
             <li><b>1</b><span data-i18n="cta_s1">下のボタンから公式LINEを友だち追加</span></li>
             <li><b>2</b><span data-i18n="cta_s2">横向きの<span class="nb">写真1枚</span>を送る</span></li>
-            <li><b>3</b><span data-i18n="cta_s3">「<span class="nb">チェック</span>」と<span class="nb">送るだけ</span>。当日中に<span class="nb">レポート</span>が<span class="nb">届きます</span></span></li>
+            <li><b>3</b><span data-i18n="cta_s3">「<span class="nb">チェック</span>」と<span class="nb">送るだけ</span>。<span class="nb">当日中に</span><span class="nb">レポート</span>が<span class="nb">届きます</span></span></li>
           </ol>
-          <a class="btn btn-line btn-block" id="ctaPrimary" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" data-i18n="cta_line_btn">LINEで<span class="nb">無料チェック⁠を⁠受⁠け⁠る</span></a>
+          <a class="btn btn-line btn-block" id="ctaPrimary" href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener" data-i18n="cta_line_btn"><span class="nb">LINEで</span><span class="nb">無料チェック⁠を⁠受⁠け⁠る</span></a>
           <a class="btn btn-ghost btn-block" id="ctaSecondary" href="https://www.instagram.com/flex_shisei_lab" target="_blank" rel="noopener" data-i18n="cta_ig_btn">Instagramを見る</a>
         </div>
 
@@ -636,8 +640,8 @@
     <footer>
       <div class="wrap">
         <p class="fname">FLEX<span class="nb">姿勢</span>ラボ</p>
-        <p data-i18n="foot_1"><span class="nb">国家資格・柔道整復師</span>による、オンライン<span class="nb">姿勢ケア</span>。店舗での施術は<span class="nb">ありません</span>。</p>
-        <p data-i18n="foot_2">これは姿勢の傾向<span class="nb">チェック</span>で、医療的な診断・治療では<span class="nb">ありません</span>。</p>
+        <p data-i18n="foot_1"><span class="nb">国家資格・柔道整復師</span>による、オンライン<span class="nb">姿勢ケア</span>。<span class="nb">店舗での施術は</span><span class="nb">ありません</span>。</p>
+        <p data-i18n="foot_2">これは姿勢の傾向<span class="nb">チェック</span>で、<span class="nb">医療的な</span>診断・治療では<span class="nb">ありません</span>。</p>
         <p class="warn" data-i18n="foot_3">首や肩にしびれがある、強い痛みが続く場合は医療機関を<span class="nb">受診してください</span>。</p>
         <div class="foot-links">
           <a href="https://www.youtube.com/@flex_shisei_lab" target="_blank" rel="noopener">YouTube</a>
@@ -654,38 +658,38 @@
       var I18N = {
         ja: {
           hero_h1a:"その首、", hero_h1b:"ほ⁠ん⁠ま⁠に⁠大⁠丈⁠夫⁠？",
-          hero_sub:"<span class=\"nb\">ストレートネック（スマホ首）</span><span class=\"nb\">の傾向が、写真1枚で分かる</span><span class=\"nb\">無料の姿勢チェック</span>",
+          hero_sub:"<span class=\"nb\">ストレートネック（スマホ首）の傾向が、</span><span class=\"nb\">写真1枚で分かる無料の姿勢チェック</span>",
           hero_stat_lbl:"首への負⁠担の目⁠安⁠・⁠最大",
           hero_stat_sub:"頭が前に出るほど、首への負⁠担は<span class=\"nb\">大きくなります</span>",
           hero_meta1:"3⁠分でできる<span class=\"nb\">セ⁠ル⁠フ⁠チ⁠ェ⁠ッ⁠ク</span>",
           hero_meta2:"<span class=\"nb\">国⁠家⁠資⁠格⁠・⁠柔⁠道⁠整⁠復⁠師</span>が<span class=\"nb\">確認します</span>",
           hero_btn:"<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>を<span class=\"nb\">はじめる</span>",
           hero_alt:"ス⁠マ⁠ホを見ながら首に手を当てている女性",
-          angle_h2:"写真で測る、<span class=\"nb\">ス⁠マ⁠ホ⁠首</span>の<span class=\"nb\">角⁠度⁠チ⁠ェ⁠ッ⁠ク</span>",
-          angle_lead:"横向きの写真に「耳⁠・⁠肩⁠・⁠腰」の3⁠点を<span class=\"nb\">置くだけ</span>。首が前に傾いている角度と、首への負⁠担の目⁠安がその場で<span class=\"nb\">分かります</span>。",
-          angle_s1:"横向きの写真を<span class=\"nb\">アップロード</span>（その場で撮影も<span class=\"nb\">できます</span>）",
+          angle_h2:"<span class=\"nb\">写真で測る、</span><span class=\"nb\">ス⁠マ⁠ホ⁠首の角⁠度⁠チ⁠ェ⁠ッ⁠ク</span>",
+          angle_lead:"横向きの写真に「耳⁠・⁠肩⁠・⁠腰」の3⁠点を<span class=\"nb\">置くだけ</span>。首が前に<span class=\"nb\">傾いている</span>角度と、首への負⁠担の目⁠安が<span class=\"nb\">その場で</span><span class=\"nb\">分かります</span>。",
+          angle_s1:"横向きの写真を<span class=\"nb\">アップロード</span>（<span class=\"nb\">その場で</span>撮影も<span class=\"nb\">できます</span>）",
           angle_s2:"写真の上で「耳 → 肩 → 腰」の順に<span class=\"nb\">タップして</span>点を置く（<span class=\"nb\">ドラッグ</span>で<span class=\"nb\">微調整できます</span>）",
           angle_s3:"角度と首への負⁠担の目⁠安を自動で<span class=\"nb\">計算します</span>",
           guide_h:"撮り方のコツ",
           guide_1:"横向きで撮る",
           guide_2:"耳と肩が見える服装で",
-          guide_3:"<span class=\"nb\">ス⁠マ⁠ホ</span>は胸の高さで、人に撮ってもらうか三脚を<span class=\"nb\">使う</span>",
+          guide_3:"<span class=\"nb\">ス⁠マ⁠ホ</span>は胸の<span class=\"nb\">高さで</span>、人に撮ってもらうか三脚を<span class=\"nb\">使う</span>",
           angle_upload:"写真を選ぶ⁠・⁠撮る",
           angle_reset:"点を<span class=\"nb\">置き直す</span>",
           angle_change:"写真を変更",
           angle_lbl_angle:"首の前傾角度",
           angle_lbl_load:"首への負⁠担（目⁠安）",
           about:"約⁠",
-          angle_note:"これは目⁠安の測定です。医療的な診⁠断では<span class=\"nb\">ありません</span>。詳しい<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>は<span class=\"nb\">国⁠家⁠資⁠格⁠・⁠柔⁠道⁠整⁠復⁠師</span>が写真を確認する<span class=\"nb\">無⁠料チ⁠ェ⁠ッ⁠ク</span>（LINE）でどうぞ。",
-          privacy:"写真はあなたの端末の中だけで<span class=\"nb\">処理されます</span>。外部に送信されることは<span class=\"nb\">ありません</span>。",
+          angle_note:"これは目⁠安の測定です。<span class=\"nb\">医療的な</span>診⁠断では<span class=\"nb\">ありません</span>。詳しい<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>は<span class=\"nb\">国⁠家⁠資⁠格⁠・⁠柔⁠道⁠整⁠復⁠師</span>が写真を確認する<span class=\"nb\">無⁠料チ⁠ェ⁠ッ⁠ク</span>（LINE）でどうぞ。",
+          privacy:"写真はあなたの端末<span class=\"nb\">の中だけで</span><span class=\"nb\">処理されます</span>。外部に送信される<span class=\"nb\">ことはありません</span>。",
           self_h2:"<span class=\"nb\">ス⁠ト⁠レ⁠ー⁠ト⁠ネ⁠ッ⁠ク</span>⁠・⁠<span class=\"nb\">セ⁠ル⁠フ⁠チ⁠ェ⁠ッ⁠ク</span>（10⁠項目）",
-          self_lead:"当てはまるものを<span class=\"nb\">タップしてください</span>。数はその場で<span class=\"nb\">数えます</span>。",
+          self_lead:"当てはまるものを<span class=\"nb\">タップしてください</span>。数は<span class=\"nb\">その場で</span><span class=\"nb\">数えます</span>。",
           self_count_lbl:"当てはまる項目",
           self_btn:"<span class=\"nb\">結果を見る</span>",
-          self_note:"この<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>は傾⁠向を見るためのもので、医療的な診⁠断では<span class=\"nb\">ありません</span>。",
+          self_note:"この<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>は傾⁠向を見るためのもので、<span class=\"nb\">医療的な</span>診⁠断では<span class=\"nb\">ありません</span>。",
           three_h2:"今日からできる、3⁠つのこと",
           three_1:"<span class=\"nb\">ス⁠マ⁠ホ</span>の画面を目の高さに<span class=\"nb\">近づける</span>",
-          three_2:"1⁠時⁠間に1⁠回、首をゆっくり回して肩を軽く<span class=\"nb\">上下させる</span>",
+          three_2:"1⁠時⁠間に1⁠回、首をゆっくり<span class=\"nb\">回して</span>肩を軽く<span class=\"nb\">上下させる</span>",
           three_3:"寝る前の<span class=\"nb\">ス⁠マ⁠ホ</span>は布団に入る前に<span class=\"nb\">区切る</span>",
           report_h2:"<span class=\"nb\">姿⁠勢⁠チ⁠ェ⁠ッ⁠ク</span>の測定<span class=\"nb\">レポート</span>",
           report_h3:"<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>結果のまとめ",
@@ -693,59 +697,59 @@
           report_r2:"首の前傾角度",
           report_r3:"推定される首への負⁠担",
           report_r4:"BMI",
-          report_r5:"適正体重までの目⁠安",
-          report_hint:"<span class=\"nb\">角⁠度⁠チ⁠ェ⁠ッ⁠ク</span>⁠・⁠<span class=\"nb\">セ⁠ル⁠フ⁠チ⁠ェ⁠ッ⁠ク</span>⁠・⁠<span class=\"nb\">姿⁠勢⁠×⁠体重チ⁠ェ⁠ッ⁠ク</span>をやると、ここにまとめて表示されます。",
+          report_r5:"適正体重<span class=\"nb\">までの目⁠安</span>",
+          report_hint:"<span class=\"nb\">角⁠度⁠チ⁠ェ⁠ッ⁠ク</span>⁠・⁠<span class=\"nb\">セ⁠ル⁠フ⁠チ⁠ェ⁠ッ⁠ク</span>⁠・⁠<span class=\"nb\">姿⁠勢⁠×⁠体重チ⁠ェ⁠ッ⁠ク</span>をやると、ここにまとめて<span class=\"nb\">表示されます</span>。",
           report_done:"<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>結果が<span class=\"nb\">そろいました</span>。詳しい見方は<span class=\"nb\">無⁠料チ⁠ェ⁠ッ⁠ク</span>で確認<span class=\"nb\">できます</span>。",
           weight_h2:"首と体重、同時に見る。",
-          weight_lead:"「楽して痩せたい」は、みんなの本音です。無理な運動や極端な食事制限ではなく、毎日の姿⁠勢と習慣の見直しから始めるための<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>です。姿⁠勢が変わると、立ち姿⁠・⁠歩き姿の印象も変わります。",
+          weight_lead:"「楽して痩せたい」は、みんなの本音です。<span class=\"nb\">無理な</span>運動や極端な食事制限ではなく、毎日の<span class=\"nb\">姿⁠勢と習慣</span>の見直しから始めるための<span class=\"nb\">チ⁠ェ⁠ッ⁠クです</span>。姿⁠勢が変わると、立ち姿⁠・⁠歩き姿の印象も変わります。",
           weight_height_lbl:"身長",
           weight_weight_lbl:"体重",
           weight_btn:"BMIと適正体重の<span class=\"nb\">目⁠安⁠を⁠見る</span>",
           weight_lbl_bmi:"BMI",
           weight_lbl_ideal:"適正体重の目⁠安（BMI 22）",
-          weight_note:"BMIは身長と体重から計算する目⁠安の指標です。医療的な診⁠断では<span class=\"nb\">ありません</span>。",
-          weight_privacy:"入力した身長と体重は、あなたの端末の中だけで<span class=\"nb\">計算されます</span>。保存⁠・⁠送信されることは<span class=\"nb\">ありません</span>。",
+          weight_note:"BMIは身長と体重から計算する目⁠安の指標です。<span class=\"nb\">医療的な</span>診⁠断では<span class=\"nb\">ありません</span>。",
+          weight_privacy:"入力した身長と体重は、あなたの端末<span class=\"nb\">の中だけで</span><span class=\"nb\">計算されます</span>。保存⁠・⁠送信される<span class=\"nb\">ことはありません</span>。",
           weight_program:"プ⁠ロ⁠グ⁠ラ⁠ムでは姿⁠勢と体重、両方を見ます。AIの毎日<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>と週1⁠回の確認で<span class=\"nb\">記録していきます</span>。",
-          weight_invalid:"身長と体重を<span class=\"nb\">入力してください</span>。身長は100⁠〜⁠220⁠cm、体重は30⁠〜⁠200⁠kgの範囲が目⁠安です。",
+          weight_invalid:"身長と体重を<span class=\"nb\">入力してください</span>。身長は100⁠〜⁠220⁠cm、体重は30⁠〜⁠200⁠kgの範囲が<span class=\"nb\">目⁠安です</span>。",
           weight_bands:[
-            {cls:"lv2", head:"BMI 18.5未満：低体重の傾⁠向です", text:"低体重の傾⁠向です。減らす方向ではなく、毎日の姿⁠勢と習慣を整えるところから<span class=\"nb\">始めましょう</span>。"},
-            {cls:"lv1", head:"BMI 18.5⁠〜⁠25未満：普通体重の範囲です", text:"普通体重の範囲内です。体重を大きく変えるより、姿⁠勢と習慣を整えて、立ち姿⁠・⁠歩き姿の印象から見直していきましょう。"},
-            {cls:"lv3", head:"BMI 25⁠〜⁠30未満：肥満（1度）の範囲です", text:"普通体重より上にある傾⁠向です。無理な運動や極端な食事制限ではなく、毎日の姿⁠勢と習慣の見直しから始めるのが、続けやすい進め方です。"},
-            {cls:"lv4", head:"BMI 30以上：肥満（2度以上）の範囲です", text:"体重による負⁠担が大きくなりやすい傾⁠向です。焦らず、姿⁠勢と習慣の見直しから一歩ずつ<span class=\"nb\">進めましょう</span>。気になる症状がある場合は、医療機関にも<span class=\"nb\">相談してください</span>。"}
+            {cls:"lv2", head:"BMI 18.5未満：低体重の傾⁠向です", text:"低体重の傾⁠向です。減らす方向ではなく、毎日の<span class=\"nb\">姿⁠勢と習慣</span>を整えるところから<span class=\"nb\">始めましょう</span>。"},
+            {cls:"lv1", head:"BMI 18.5⁠〜⁠25未満：普通体重の範囲です", text:"普通体重の範囲内です。体重を大きく変えるより、<span class=\"nb\">姿⁠勢と習慣</span>を整えて、立ち姿⁠・⁠歩き姿の印象から見直していきましょう。"},
+            {cls:"lv3", head:"BMI 25⁠〜⁠30未満：肥満（1度）の範囲です", text:"普通体重より上にある傾⁠向です。<span class=\"nb\">無理な</span>運動や極端な食事制限ではなく、毎日の<span class=\"nb\">姿⁠勢と習慣</span>の見直しから始めるのが、続けやすい進め方です。"},
+            {cls:"lv4", head:"BMI 30以上：肥満（2度以上）の範囲です", text:"体重による負⁠担が大きくなりやすい傾⁠向です。焦らず、<span class=\"nb\">姿⁠勢と習慣</span>の見直しから一歩ずつ<span class=\"nb\">進めましょう</span>。気になる症状がある場合は、医療機関にも<span class=\"nb\">相談してください</span>。"}
           ],
-          weight_diff_over:function(diff, ideal){ return "適正体重（約⁠"+ideal+"⁠kg）まで、目⁠安として約⁠"+diff+"⁠kgの差があります。無理なペースではなく、姿⁠勢と習慣の見直しから<span class=\"nb\">始めてみてください</span>。"; },
-          weight_diff_under:function(diff, ideal){ return "適正体重（約⁠"+ideal+"⁠kg）まで、目⁠安として約⁠"+diff+"⁠kg<span class=\"nb\">下回っています</span>。減らす方向ではなく、姿⁠勢と毎日の習慣を整えるところから<span class=\"nb\">始めましょう</span>。"; },
-          weight_diff_normal:function(ideal){ return "普通体重の範囲内です。適正体重の目⁠安は約⁠"+ideal+"⁠kgですが、無理に減らす必要は<span class=\"nb\">ありません</span>。姿⁠勢と習慣を整えることを<span class=\"nb\">優先しましょう</span>。"; },
+          weight_diff_over:function(diff, ideal){ return "適正体重（約⁠"+ideal+"⁠kg）まで、目⁠安として約⁠"+diff+"⁠kgの差があります。<span class=\"nb\">無理な</span>ペースではなく、<span class=\"nb\">姿⁠勢と習慣</span>の見直しから<span class=\"nb\">始めてみてください</span>。"; },
+          weight_diff_under:function(diff, ideal){ return "適正体重（約⁠"+ideal+"⁠kg）まで、目⁠安として約⁠"+diff+"⁠kg<span class=\"nb\">下回っています</span>。減らす方向ではなく、<span class=\"nb\">姿⁠勢と毎日の習慣</span>を整えるところから<span class=\"nb\">始めましょう</span>。"; },
+          weight_diff_normal:function(ideal){ return "普通体重の範囲内です。適正体重の目⁠安は約⁠"+ideal+"⁠kgですが、無理に減らす必要は<span class=\"nb\">ありません</span>。<span class=\"nb\">姿⁠勢と習慣</span>を整えることを<span class=\"nb\">優先しましょう</span>。"; },
           rep_bmi:function(b){ return b.toFixed(1); },
           rep_ideal_over:function(diff, ideal){ return "適正体重（約⁠"+ideal+"⁠kg）まで約⁠"+diff+"⁠kg"; },
           rep_ideal_under:function(diff, ideal){ return "適正体重（約⁠"+ideal+"⁠kg）まで約⁠"+diff+"⁠kg<span class=\"nb\">下回っています</span>"; },
           rep_ideal_normal:function(ideal){ return "普通体重の範囲内です（適正体重の目⁠安 約⁠"+ideal+"⁠kg）"; },
-          rep_todo_weight:"<span class=\"nb\">姿⁠勢⁠×⁠体重チ⁠ェ⁠ッ⁠ク</span>はまだです",
+          rep_todo_weight:"<span class=\"nb\">姿⁠勢⁠×⁠体重チ⁠ェ⁠ッ⁠ク</span>は<span class=\"nb\">まだです</span>",
           cta_h2:"<span class=\"nb\">写真1⁠枚</span>の<span class=\"nb\">無⁠料⁠姿⁠勢⁠チ⁠ェ⁠ッ⁠ク</span>",
-          cta_lead:"横向きの<span class=\"nb\">写真1⁠枚</span>を公式LINEに送って「<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>」と<span class=\"nb\">送るだけ</span>。<span class=\"nb\">国⁠家⁠資⁠格⁠・⁠柔⁠道⁠整⁠復⁠師</span>が確認し、当日中に<span class=\"nb\">レポート</span>を<span class=\"nb\">お返しします</span>。",
+          cta_lead:"横向きの<span class=\"nb\">写真1⁠枚</span>を公式LINEに送って「<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>」と<span class=\"nb\">送るだけ</span>。<span class=\"nb\">国⁠家⁠資⁠格⁠・⁠柔⁠道⁠整⁠復⁠師</span>が確認し、<span class=\"nb\">当日中に</span><span class=\"nb\">レポート</span>を<span class=\"nb\">お返しします</span>。",
           cta_s1:"下のボタンから公式LINEを友だち追加",
           cta_s2:"横向きの<span class=\"nb\">写真1⁠枚</span>を送る",
-          cta_s3:"「<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>」と<span class=\"nb\">送るだけ</span>。当日中に<span class=\"nb\">レポート</span>が<span class=\"nb\">届きます</span>",
-          cta_line_btn:"LINEで<span class=\"nb\">無⁠料⁠チ⁠ェ⁠ッ⁠ク⁠を⁠受⁠け⁠る</span>",
+          cta_s3:"「<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>」と<span class=\"nb\">送るだけ</span>。<span class=\"nb\">当日中に</span><span class=\"nb\">レポート</span>が<span class=\"nb\">届きます</span>",
+          cta_line_btn:"<span class=\"nb\">LINEで</span><span class=\"nb\">無⁠料⁠チ⁠ェ⁠ッ⁠ク⁠を⁠受⁠け⁠る</span>",
           cta_ig_btn:"Instagramを見る",
           cta_ig_primary:"<span class=\"nb\">Instagram DM</span>で<span class=\"nb\">無⁠料⁠チ⁠ェ⁠ッ⁠ク⁠を⁠受⁠け⁠る</span>",
-          foot_1:"<span class=\"nb\">国⁠家⁠資⁠格⁠・⁠柔⁠道⁠整⁠復⁠師</span>による、オンライン<span class=\"nb\">姿⁠勢ケ⁠ア</span>。店舗での施術は<span class=\"nb\">ありません</span>。",
-          foot_2:"これは姿⁠勢の傾⁠向<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>で、医療的な診⁠断⁠・⁠治療では<span class=\"nb\">ありません</span>。",
+          foot_1:"<span class=\"nb\">国⁠家⁠資⁠格⁠・⁠柔⁠道⁠整⁠復⁠師</span>による、オンライン<span class=\"nb\">姿⁠勢ケ⁠ア</span>。<span class=\"nb\">店舗での施術は</span><span class=\"nb\">ありません</span>。",
+          foot_2:"これは姿⁠勢の傾⁠向<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>で、<span class=\"nb\">医療的な</span>診⁠断⁠・⁠治療では<span class=\"nb\">ありません</span>。",
           foot_3:"首や肩にしびれがある、強い痛みが続く場合は医療機関を<span class=\"nb\">受診してください</span>。",
           items:[
-            "<span class=\"nb\">ス⁠マ⁠ホ</span>を見るとき、画面が胸の高さより下にある",
-            "電車やソファで、首を前に出して<span class=\"nb\">ス⁠マ⁠ホ</span>を見ている",
-            "パソコンの画面が、目線より下にある",
-            "寝ながら<span class=\"nb\">ス⁠マ⁠ホ</span>を見ることが多い",
-            "夕方になると、首や肩が限界に感じる",
-            "朝起きたとき、首が固まっている",
-            "首を回すと、ゴリゴリと音がしたり、引っかかる感じがする",
-            "湿布やマッサージで、その場だけ楽になるのを繰り返している",
-            "1⁠時⁠間以上、同じ姿⁠勢で座りっぱなしになることが多い",
-            "頭が重い、目が疲れやすいと感じることが増えた"
+            "<span class=\"nb\">ス⁠マ⁠ホ</span>を見るとき、画面が胸の<span class=\"nb\">高さより</span><span class=\"nb\">下にある</span>",
+            "電車やソファで、首を前に<span class=\"nb\">出して</span><span class=\"nb\">ス⁠マ⁠ホ</span>を<span class=\"nb\">見ている</span>",
+            "パソコンの画面が、目線より<span class=\"nb\">下にある</span>",
+            "寝ながら<span class=\"nb\">ス⁠マ⁠ホ</span>を見る<span class=\"nb\">ことが多い</span>",
+            "夕方になると、首や肩が限界に<span class=\"nb\">感じる</span>",
+            "朝起きたとき、首が<span class=\"nb\">固まっている</span>",
+            "首を回すと、ゴリゴリと音が<span class=\"nb\">したり</span>、引っかかる感じがする",
+            "湿布やマッサージで、その場だけ楽になるのを<span class=\"nb\">繰り返している</span>",
+            "1⁠時⁠間以上、同じ姿⁠勢で<span class=\"nb\">座りっぱなし</span>になる<span class=\"nb\">ことが多い</span>",
+            "頭が重い、目が疲れやすいと<span class=\"nb\">感じる</span><span class=\"nb\">ことが増えた</span>"
           ],
           bands:[
-            {cls:"lv1", head:"0⁠〜⁠2⁠個：今のところ大きな傾⁠向は<span class=\"nb\">見られません</span>", text:"今のところ大きな傾⁠向は<span class=\"nb\">見られません</span>。姿⁠勢のくせは少しずつ積み重なるので、たまにこの<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>をして<span class=\"nb\">みてください</span>。"},
+            {cls:"lv1", head:"0⁠〜⁠2⁠個：今のところ大きな傾⁠向は<span class=\"nb\">見られません</span>", text:"今のところ大きな傾⁠向は<span class=\"nb\">見られません</span>。姿⁠勢のくせは少しずつ積み重なるので、たまにこの<span class=\"nb\">チ⁠ェ⁠ッ⁠ク</span>を<span class=\"nb\">して</span><span class=\"nb\">みてください</span>。"},
             {cls:"lv2", head:"3⁠〜⁠5⁠個：<span class=\"nb\">ス⁠マ⁠ホ⁠首</span>の傾⁠向が<span class=\"nb\">出てきています</span>", text:"<span class=\"nb\">ス⁠マ⁠ホ⁠首</span>の傾⁠向が<span class=\"nb\">出てきています</span>。まずは<span class=\"nb\">ス⁠マ⁠ホ</span>を見る高さと、1⁠時⁠間に1⁠回の<span class=\"nb\">リセット</span>から<span class=\"nb\">始めてみてください</span>。"},
             {cls:"lv3", head:"6⁠〜⁠8⁠個：首への負⁠担が<span class=\"nb\">積み重なっています</span>", text:"首への負⁠担がかなり積み重なっている状態です。姿⁠勢のくせを1⁠つずつ見直すタイミングです。"},
             {cls:"lv4", head:"9⁠〜⁠10⁠個：首ががんばりすぎている状態です", text:"首が毎日の姿⁠勢のくせにがんばりすぎている状態です。<span class=\"nb\">ス⁠マ⁠ホ</span>の高さと座る姿⁠勢から見直して<span class=\"nb\">みてください</span>。"}
@@ -757,13 +761,13 @@
           angle_comments:[
             "頭の位置はほぼ真上。良い状態を<span class=\"nb\">キープ</span>。",
             "少し前に出ています。<span class=\"nb\">ス⁠マ⁠ホ</span>の高さ意識から。",
-            "前に出た状態が続いている傾⁠向。負⁠担は頭の重さの3⁠倍以上に。",
+            "前に出た状態が<span class=\"nb\">続いている</span>傾⁠向。負⁠担は頭の重さの3⁠倍以上に。",
             "かなり前に出ています。<span class=\"nb\">写真チ⁠ェ⁠ッ⁠ク</span>で詳しく見る価値あり。"
           ],
           rep_count:function(n){ return n+" / 10 個"; },
           rep_deg:function(d){ return d+"⁠°"; },
           rep_kg:function(k){ return "約 "+k+" kg"; },
-          rep_todo_angle:"<span class=\"nb\">角⁠度⁠チ⁠ェ⁠ッ⁠ク</span>はまだです",
+          rep_todo_angle:"<span class=\"nb\">角⁠度⁠チ⁠ェ⁠ッ⁠ク</span>は<span class=\"nb\">まだです</span>",
           rep_todo_self:"「<span class=\"nb\">結果を見る</span>」を押すと<span class=\"nb\">反映されます</span>",
           en_note_html:'JP: <span class="nb">無⁠料⁠姿⁠勢⁠チ⁠ェ⁠ッ⁠ク</span>は公式LINEでも<span class="nb">受けられます</span>。<span class="nb">写真1⁠枚</span>を送って「<span class="nb">チ⁠ェ⁠ッ⁠ク</span>」と<span class="nb">送るだけ</span>： <a href="https://line.me/R/ti/p/@389cioab" target="_blank" rel="noopener">LINE公式アカウント</a>'
         },
